@@ -1,0 +1,15 @@
+# TimesFM 1.x (JAX / PAX backend) -- the version used in the paper
+timesfm==1.1.0
+jax[cuda12]
+paxml
+praxis
+einshape
+utilsforecast
+tensorflow
+numpy
+pandas
+scikit-learn
+tqdm
+matplotlib
+yfinance
+huggingface_hub

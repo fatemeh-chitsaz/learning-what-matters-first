@@ -110,7 +110,7 @@ def train_runs(
     results = {"method": method_name, "runs": []}
     for run in range(num_runs):
         log(f"========== {method_name}: run {run + 1}/{num_runs} ==========")
-        # As in the original notebooks every run starts from the same initial
+        # As in the paper experiments every run starts from the same initial
         # state (seed 1234); run-to-run variation comes from non-deterministic
         # GPU kernels. This also makes the cross-run weight analysis meaningful.
         trainer = training.Trainer(training.build_task(method.model_cfg, method.learner()),

@@ -1,6 +1,6 @@
 """PAX training utilities shared by every fine-tuning strategy.
 
-This is the training loop of our notebooks, factored into functions:
+This is the training loop used for the paper, factored into functions:
 pmap-ed train/eval steps, early stopping on the validation loss (patience 5)
 and one checkpoint per run holding the best validation state.
 """

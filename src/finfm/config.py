@@ -17,7 +17,7 @@ VAL_START = "2022-01-01"
 TEST_START = "2023-01-01"
 MIN_TRAIN_OBSERVATIONS = 100
 
-# --- Training defaults (identical to the notebooks) -------------------------
+# --- Training defaults (identical to the paper experiments) -------------------------
 BATCH_SIZE = 16
 NUM_EPOCHS = 100
 PATIENCE = 5

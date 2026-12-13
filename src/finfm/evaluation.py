@@ -1,6 +1,6 @@
 """MSE in price space, averaged over all stocks (the metric of both papers).
 
-Two ways to get forecasts, exactly as in the notebooks:
+Two ways to get forecasts, exactly as in the paper experiments:
 
 * ``forecaster_predictions`` -- load the fine-tuned backbone into the TimesFM
   inference API and read the median (q=0.5) head. Used for every strategy that

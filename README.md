@@ -53,7 +53,7 @@ and tuning one module at a time is better still.
 
 | Folder | Content | ID MSE | OOD MSE |
 |---|---|---:|---:|
-| `sequential/phase4` | Best checkpoint of the sequential run (validation stopped improving after transformer block 2) | 31.98 | 20.67 |
+| `sequential/` | Best checkpoint of the sequential run (validation stopped improving after transformer block 2) | 31.98 | 20.67 |
 
 ```bash
 huggingface-cli download fatemeh-chitsaz/learning-what-matters-first --local-dir weights
@@ -71,7 +71,6 @@ scripts/
   analyze_ntp.py     # full fine-tuning with per-epoch checkpoints -> NTP per module
   train_sequential.py --plan sequential|if_gu|gu|adaptive
   train_baseline.py  --method full|lora|bitfit|layernorm|residual_only
-original_notebooks/  # the exact notebooks behind the paper numbers (with outputs)
 ```
 
 ### Quick start
@@ -97,8 +96,8 @@ A long sequential run can be resumed with `--start-phase K --best-eval-loss L`.
 
 ## Other experiments
 
-* **Adaptive order**: horizon block third instead of last (`sequential_adaptive_order.ipynb`).
-* **Cumulative unfreezing with decaying layer LR** (×0.8 per layer) (`gradual_unfreezing_layer_lr_decay.ipynb`).
+* **Adaptive order**: horizon block third instead of last: `python scripts/train_sequential.py --plan adaptive`.
+* **Cumulative unfreezing with decaying layer LR** (×0.8 per layer).
 * **Dual Adaptation**, a frozen-backbone alternative: [dual-adaptation-tsfm](https://github.com/fatemeh-chitsaz/dual-adaptation-tsfm).
 * Weekly research log of the thesis: [androidwoman/stock-prediction](https://github.com/androidwoman/stock-prediction).
 

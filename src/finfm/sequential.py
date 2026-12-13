@@ -148,7 +148,7 @@ def run_plan(
 
     ``tfm`` always holds the weights to start the next phase from: the best
     checkpoint of the phase if it improved, otherwise its last-epoch weights
-    (this mirrors the original notebooks exactly). Use ``start_phase`` and
+    (this mirrors the paper experiments exactly). Use ``start_phase`` and
     ``best_eval_loss`` to resume an interrupted run.
     """
     from timesfm import patched_decoder

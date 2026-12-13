@@ -1,4 +1,4 @@
-# Vendored verbatim from google-research/timesfm (v1 `adapter/` folder), as used in our notebooks.
+# Vendored verbatim from google-research/timesfm (v1 `adapter/` folder), as used in our experiments.
 # Copyright 2024 The Google Research Authors.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

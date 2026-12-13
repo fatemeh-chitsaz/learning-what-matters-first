@@ -10,7 +10,7 @@ import argparse
 import json
 import os
 
-from finfm import config, data, evaluation, sequential, training
+from learning_what_matters import config, data, evaluation, sequential, training
 
 
 def evaluate(tfm, stocks, split="test"):

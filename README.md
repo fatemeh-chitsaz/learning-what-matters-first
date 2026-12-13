@@ -62,7 +62,7 @@ huggingface-cli download fatemeh-chitsaz/learning-what-matters-first --local-dir
 ## Code
 
 ```
-src/finfm/
+src/learning_what_matters/
   sequential.py      # ★ plans (sequential / gu / if_gu / adaptive), discriminative LR, phase loop
   weight_analysis.py # ★ Normalized Tuning Progress (NTP) and weight-change statistics
   config.py, data.py, training.py, evaluation.py, strategies.py, pipeline.py, adapters/

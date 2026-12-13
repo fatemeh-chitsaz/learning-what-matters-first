@@ -14,7 +14,7 @@ import os
 
 import pandas as pd
 
-from finfm import config, data, pipeline, training, weight_analysis
+from learning_what_matters import config, data, pipeline, training, weight_analysis
 
 
 def main():

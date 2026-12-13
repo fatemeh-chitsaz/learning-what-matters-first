@@ -13,7 +13,7 @@ import os
 
 import yfinance as yf
 
-from finfm import config
+from learning_what_matters import config
 
 
 def main():

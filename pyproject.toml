@@ -3,7 +3,7 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "finfm-learning-what-matters-first"
+name = "learning-what-matters-first"
 version = "1.0.0"
 description = "Adapting the TimesFM foundation model to stock price forecasting"
 requires-python = ">=3.10"

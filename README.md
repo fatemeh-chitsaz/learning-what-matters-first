@@ -3,7 +3,7 @@
 **Fatemeh Chitsaz, Saman Heratizadeh** · School of Intelligent Systems, University of Tehran
 *1st ICML Workshop on Foundation Models for Structured Data, Vancouver, 2025*
 
-📄 Paper: PAPER_URL ([PDF copy](results/paper.pdf)) · 🖼️ [Poster](results/poster.pdf) · 🤗 Weights: [HF_REPO_URL](HF_REPO_URL)
+📄 Paper: [OpenReview](https://openreview.net/forum?id=HnUjWA1RCs) ([PDF copy](results/paper.pdf)) · 🖼️ [Poster](results/poster.pdf) · 🤗 Weights: [fatemeh-chitsaz/learning-what-matters-first](https://huggingface.co/fatemeh-chitsaz/learning-what-matters-first)
 
 Fine-tuning **TimesFM** on stock prices gives a trade-off: better on the training stocks, worse on
 **unseen stocks**. We look *inside* fine-tuning and measure how much each module's updates move it
@@ -56,7 +56,7 @@ and tuning one module at a time is better still.
 | `sequential/phase4` | Best checkpoint of the sequential run (validation stopped improving after transformer block 2) | 31.98 | 20.67 |
 
 ```bash
-huggingface-cli download HF_REPO_ID --local-dir weights
+huggingface-cli download fatemeh-chitsaz/learning-what-matters-first --local-dir weights
 ```
 
 ## Code
@@ -99,7 +99,7 @@ A long sequential run can be resumed with `--start-phase K --best-eval-loss L`.
 
 * **Adaptive order**: horizon block third instead of last (`sequential_adaptive_order.ipynb`).
 * **Cumulative unfreezing with decaying layer LR** (×0.8 per layer) (`gradual_unfreezing_layer_lr_decay.ipynb`).
-* **Dual Adaptation**, a frozen-backbone alternative: [dual-adaptation-tsfm](https://github.com/androidwoman/dual-adaptation-tsfm).
+* **Dual Adaptation**, a frozen-backbone alternative: [dual-adaptation-tsfm](https://github.com/fatemeh-chitsaz/dual-adaptation-tsfm).
 * Weekly research log of the thesis: [androidwoman/stock-prediction](https://github.com/androidwoman/stock-prediction).
 
 ## Citation
